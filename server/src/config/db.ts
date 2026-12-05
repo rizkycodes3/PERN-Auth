@@ -1,11 +1,7 @@
 import { Pool } from "pg";
-import dotenv from "dotenv";
+import { env } from "./env.js";
 
-dotenv.config();
-
-const pool = new Pool({
-  connectionString: process.env.DATABASE_URL,
-});
+const pool = new Pool({ connectionString: env.DATABASE_URL });
 
 pool.on("connect", () => console.info("Connected to the database"));
 pool.on("error", (err) => console.error("Database error", err));
