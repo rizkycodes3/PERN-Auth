@@ -4,8 +4,9 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "dev": "npx tsc --watch",
-    "build": "node --watch ./dist/server.js"
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
   },
   "keywords": [],
   "type": "module",
@@ -26,6 +27,7 @@
     "@types/node": "^26.6.11",
     "@types/pg": "^8.23.1",
     "ts-node": "^10.9.2",
+    "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
 }
